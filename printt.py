@@ -1,0 +1,1 @@
+print("1st phase of the project is completed")
